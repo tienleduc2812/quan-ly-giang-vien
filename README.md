@@ -10,7 +10,7 @@ Dự án thực hành môn MH31 - Xây dựng website bằng phần mềm mã ng
  
 ## Tác giả
  
-- Lê Tấn Tài - Lớp Lập trình máy tính 1- K16 - Trường Cao đẳng nghề Bách khoa Hà Nội
+- Lê Đức Tiến - Lớp Lập trình máy tính 1- K16 - Trường Cao đẳng nghề Bách khoa Hà Nội
  
 ## Giấy phép
  
