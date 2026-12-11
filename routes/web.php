@@ -11,6 +11,7 @@ Route::get('/', function () {
 Route::get('/gioi-thieu', function () {
     return 'Hệ thống quản lý giảng viên - Khoa Công nghệ thông tin - Trường Cao đẳng nghề Bách khoa Hà Nội';
 })->name('about');
+ 
 // Tham số bắt buộc {ma}: mã giảng viên dạng GV + 3 chữ số, ví dụ GV001
 Route::get('/giang-vien/{ma}', function ($ma) {
     return 'Thông tin giảng viên có mã: ' . $ma;
