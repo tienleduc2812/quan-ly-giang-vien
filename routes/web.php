@@ -1,6 +1,9 @@
 <?php
  
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
+
  
 // Route trả về view, đặt tên là home
 Route::get('/', function () {
@@ -31,3 +34,8 @@ Route::get('/lien-ket', function () {
     $html .= '<p><a href="' . route('xinchao', ['ten' => 'Hoa']) . '">Chào cô Hoa</a>: ' . route('xinchao', ['ten' => 'Hoa']) . '</p>';
     return $html;
 })->name('links');
+
+// Trang tổng quan, giới thiệu và danh sách giảng viên mẫu do controller xử lý
+Route::get('/', [HomeController::class, 'index'])->name('home');
+Route::get('/gioi-thieu', [PageController::class, 'about'])->name('about');
+Route::get('/danh-sach-giang-vien', [PageController::class, 'danhSachGiangVien'])->name('giangvien.mau');
